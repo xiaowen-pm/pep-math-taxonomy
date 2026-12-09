@@ -1,0 +1,1327 @@
+{
+  "sourceCommit": "566159e8d9c7b596506b06fc2710ef871e8051da",
+  "rows": [
+    {
+      "grade": "7-up",
+      "topics": 64,
+      "edges": 87,
+      "clusters": 12,
+      "standardsFile": true
+    },
+    {
+      "grade": "7-down",
+      "topics": 29,
+      "edges": 42,
+      "clusters": 10,
+      "standardsFile": true
+    },
+    {
+      "grade": "8-up",
+      "topics": 28,
+      "edges": 41,
+      "clusters": 9,
+      "standardsFile": true
+    },
+    {
+      "grade": "8-down",
+      "topics": 19,
+      "edges": 27,
+      "clusters": 6,
+      "standardsFile": false
+    },
+    {
+      "grade": "9-up",
+      "topics": 18,
+      "edges": 25,
+      "clusters": 5,
+      "standardsFile": true
+    },
+    {
+      "grade": "9-down",
+      "topics": 11,
+      "edges": 15,
+      "clusters": 4,
+      "standardsFile": true
+    }
+  ],
+  "total": {
+    "topics": 169,
+    "uniqueIds": 157,
+    "edges": 237,
+    "clusters": 46
+  },
+  "duplicates": [
+    {
+      "id": "mt_ch21_001",
+      "topics": [
+        {
+          "grade": "8-down",
+          "name": "四边形与多边形的概念"
+        },
+        {
+          "grade": "9-up",
+          "name": "一元二次方程的概念"
+        }
+      ]
+    },
+    {
+      "id": "mt_ch21_002",
+      "topics": [
+        {
+          "grade": "8-down",
+          "name": "平行四边形的性质与判定"
+        },
+        {
+          "grade": "9-up",
+          "name": "配方法解一元二次方程"
+        }
+      ]
+    },
+    {
+      "id": "mt_ch21_003",
+      "topics": [
+        {
+          "grade": "8-down",
+          "name": "矩形的性质与判定"
+        },
+        {
+          "grade": "9-up",
+          "name": "公式法解一元二次方程"
+        }
+      ]
+    },
+    {
+      "id": "mt_ch21_004",
+      "topics": [
+        {
+          "grade": "8-down",
+          "name": "菱形的性质与判定"
+        },
+        {
+          "grade": "9-up",
+          "name": "因式分解法解一元二次方程"
+        }
+      ]
+    },
+    {
+      "id": "mt_ch21_005",
+      "topics": [
+        {
+          "grade": "8-down",
+          "name": "正方形的性质与判定"
+        },
+        {
+          "grade": "9-up",
+          "name": "用一元二次方程解决实际问题"
+        }
+      ]
+    },
+    {
+      "id": "mt_ch22_001",
+      "topics": [
+        {
+          "grade": "8-down",
+          "name": "函数的概念"
+        },
+        {
+          "grade": "9-up",
+          "name": "二次函数的概念"
+        }
+      ]
+    },
+    {
+      "id": "mt_ch22_002",
+      "topics": [
+        {
+          "grade": "8-down",
+          "name": "函数的三种表示方法"
+        },
+        {
+          "grade": "9-up",
+          "name": "二次函数图象的平移变换"
+        }
+      ]
+    },
+    {
+      "id": "mt_ch23_001",
+      "topics": [
+        {
+          "grade": "8-down",
+          "name": "一次函数和正比例函数的概念"
+        },
+        {
+          "grade": "9-up",
+          "name": "旋转变换的概念与性质"
+        }
+      ]
+    },
+    {
+      "id": "mt_ch23_002",
+      "topics": [
+        {
+          "grade": "8-down",
+          "name": "一次函数的图象和性质"
+        },
+        {
+          "grade": "9-up",
+          "name": "中心对称与中心对称图形"
+        }
+      ]
+    },
+    {
+      "id": "mt_ch24_001",
+      "topics": [
+        {
+          "grade": "8-down",
+          "name": "平均数、中位数、众数"
+        },
+        {
+          "grade": "9-up",
+          "name": "圆的基本概念与垂径定理"
+        }
+      ]
+    },
+    {
+      "id": "mt_ch24_002",
+      "topics": [
+        {
+          "grade": "8-down",
+          "name": "方差与标准差"
+        },
+        {
+          "grade": "9-up",
+          "name": "弧、弦、圆心角的关系与圆周角定理"
+        }
+      ]
+    },
+    {
+      "id": "mt_ch24_003",
+      "topics": [
+        {
+          "grade": "8-down",
+          "name": "四分位数"
+        },
+        {
+          "grade": "9-up",
+          "name": "点、直线与圆的位置关系"
+        }
+      ]
+    }
+  ],
+  "dangling": [],
+  "ambiguous": [
+    {
+      "topicId": "mt_ch21_001",
+      "prerequisiteId": "mt_ch13_004",
+      "strength": "hard",
+      "reason": "多边形内角和公式从三角形内角和推导（分割为三角形）",
+      "grade": "8-down"
+    },
+    {
+      "topicId": "mt_ch21_002",
+      "prerequisiteId": "mt_ch21_001",
+      "strength": "hard",
+      "reason": "平行四边形是特殊四边形，需先理解四边形基础",
+      "grade": "8-down"
+    },
+    {
+      "topicId": "mt_ch21_002",
+      "prerequisiteId": "mt_ch7_005",
+      "strength": "hard",
+      "reason": "平行四边形定义和性质涉及平行线判定和性质",
+      "grade": "8-down"
+    },
+    {
+      "topicId": "mt_ch21_003",
+      "prerequisiteId": "mt_ch21_002",
+      "strength": "hard",
+      "reason": "矩形是特殊的平行四边形",
+      "grade": "8-down"
+    },
+    {
+      "topicId": "mt_ch21_004",
+      "prerequisiteId": "mt_ch21_002",
+      "strength": "hard",
+      "reason": "菱形是特殊的平行四边形",
+      "grade": "8-down"
+    },
+    {
+      "topicId": "mt_ch21_005",
+      "prerequisiteId": "mt_ch21_003",
+      "strength": "hard",
+      "reason": "正方形既是矩形又是菱形",
+      "grade": "8-down"
+    },
+    {
+      "topicId": "mt_ch21_005",
+      "prerequisiteId": "mt_ch21_004",
+      "strength": "hard",
+      "reason": "正方形既是矩形又是菱形",
+      "grade": "8-down"
+    },
+    {
+      "topicId": "mt_ch22_001",
+      "prerequisiteId": "mt_ch9_001",
+      "strength": "soft",
+      "reason": "函数图象需要坐标系基础",
+      "grade": "8-down"
+    },
+    {
+      "topicId": "mt_ch22_002",
+      "prerequisiteId": "mt_ch22_001",
+      "strength": "hard",
+      "reason": "函数表示方法建立在函数概念基础上",
+      "grade": "8-down"
+    },
+    {
+      "topicId": "mt_ch22_002",
+      "prerequisiteId": "mt_ch9_001",
+      "strength": "hard",
+      "reason": "图象法需要平面直角坐标系",
+      "grade": "8-down"
+    },
+    {
+      "topicId": "mt_ch23_001",
+      "prerequisiteId": "mt_ch22_001",
+      "strength": "hard",
+      "reason": "一次函数是函数的具体类型",
+      "grade": "8-down"
+    },
+    {
+      "topicId": "mt_ch23_002",
+      "prerequisiteId": "mt_ch23_001",
+      "strength": "hard",
+      "reason": "研究图象性质需先理解一次函数概念",
+      "grade": "8-down"
+    },
+    {
+      "topicId": "mt_ch23_002",
+      "prerequisiteId": "mt_ch22_002",
+      "strength": "hard",
+      "reason": "画图象需掌握函数图象表示方法",
+      "grade": "8-down"
+    },
+    {
+      "topicId": "mt_ch23_003",
+      "prerequisiteId": "mt_ch23_002",
+      "strength": "hard",
+      "reason": "函数与方程不等式的关系依赖图象分析",
+      "grade": "8-down"
+    },
+    {
+      "topicId": "mt_ch23_004",
+      "prerequisiteId": "mt_ch23_002",
+      "strength": "hard",
+      "reason": "实际问题建模需要掌握一次函数图象和性质",
+      "grade": "8-down"
+    },
+    {
+      "topicId": "mt_ch24_001",
+      "prerequisiteId": "mt_ch12_001",
+      "strength": "soft",
+      "reason": "数据分析建立在统计调查数据收集基础上",
+      "grade": "8-down"
+    },
+    {
+      "topicId": "mt_ch24_002",
+      "prerequisiteId": "mt_ch24_001",
+      "strength": "hard",
+      "reason": "方差计算需要先求平均数",
+      "grade": "8-down"
+    },
+    {
+      "topicId": "mt_ch24_002",
+      "prerequisiteId": "mt_ch8_001",
+      "strength": "soft",
+      "reason": "标准差涉及开平方运算",
+      "grade": "8-down"
+    },
+    {
+      "topicId": "mt_ch24_003",
+      "prerequisiteId": "mt_ch24_001",
+      "strength": "hard",
+      "reason": "四分位数基于中位数概念扩展",
+      "grade": "8-down"
+    },
+    {
+      "topicId": "mt_ch21_001",
+      "prerequisiteId": "mt_ch15_001",
+      "strength": "hard",
+      "reason": "一元二次方程是整式方程，需整式运算基础（整式乘法、因式分解）",
+      "grade": "9-up"
+    },
+    {
+      "topicId": "mt_ch21_002",
+      "prerequisiteId": "mt_ch21_001",
+      "strength": "hard",
+      "reason": "配方法是在一元二次方程概念基础上的求解方法",
+      "grade": "9-up"
+    },
+    {
+      "topicId": "mt_ch21_002",
+      "prerequisiteId": "mt_ch16_001",
+      "strength": "hard",
+      "reason": "配方法用到完全平方公式 (a+b)²",
+      "grade": "9-up"
+    },
+    {
+      "topicId": "mt_ch21_003",
+      "prerequisiteId": "mt_ch21_002",
+      "strength": "hard",
+      "reason": "求根公式由配方法推导而来，理解公式需先掌握配方",
+      "grade": "9-up"
+    },
+    {
+      "topicId": "mt_ch21_004",
+      "prerequisiteId": "mt_ch21_001",
+      "strength": "hard",
+      "reason": "因式分解法需先将方程化为标准形式",
+      "grade": "9-up"
+    },
+    {
+      "topicId": "mt_ch21_004",
+      "prerequisiteId": "mt_ch16_001",
+      "strength": "hard",
+      "reason": "因式分解法直接用到八上因式分解技能",
+      "grade": "9-up"
+    },
+    {
+      "topicId": "mt_ch21_005",
+      "prerequisiteId": "mt_ch21_003",
+      "strength": "hard",
+      "reason": "应用题建模后通常用公式法或因式分解法求解",
+      "grade": "9-up"
+    },
+    {
+      "topicId": "mt_ch21_005",
+      "prerequisiteId": "mt_ch21_004",
+      "strength": "soft",
+      "reason": "有些应用题能用因式分解法更快求解",
+      "grade": "9-up"
+    },
+    {
+      "topicId": "mt_ch22_001",
+      "prerequisiteId": "mt_ch21_001",
+      "strength": "hard",
+      "reason": "理解二次函数与一元二次方程的关系需先知道一元二次方程",
+      "grade": "9-up"
+    },
+    {
+      "topicId": "mt_ch22_001",
+      "prerequisiteId": "mt_ch23_001",
+      "strength": "hard",
+      "reason": "二次函数建立在一次函数/函数概念基础上（八下已学函数定义）",
+      "grade": "9-up"
+    },
+    {
+      "topicId": "mt_ch22_002",
+      "prerequisiteId": "mt_ch22_001",
+      "strength": "hard",
+      "reason": "平移变换是在掌握 y=ax² 图象后的进一步研究",
+      "grade": "9-up"
+    },
+    {
+      "topicId": "mt_ch22_003",
+      "prerequisiteId": "mt_ch22_002",
+      "strength": "hard",
+      "reason": "一般式需通过配方转化为顶点式",
+      "grade": "9-up"
+    },
+    {
+      "topicId": "mt_ch22_003",
+      "prerequisiteId": "mt_ch21_002",
+      "strength": "hard",
+      "reason": "一般式的分析用到配方技能",
+      "grade": "9-up"
+    },
+    {
+      "topicId": "mt_ch22_004",
+      "prerequisiteId": "mt_ch21_003",
+      "strength": "hard",
+      "reason": "判别式的几何解释对应求根公式中的Δ",
+      "grade": "9-up"
+    },
+    {
+      "topicId": "mt_ch23_001",
+      "prerequisiteId": "mt_ch14_001",
+      "strength": "soft",
+      "reason": "旋转对称性与轴对称（八上）是平行的图形变换",
+      "grade": "9-up"
+    },
+    {
+      "topicId": "mt_ch23_002",
+      "prerequisiteId": "mt_ch23_001",
+      "strength": "hard",
+      "reason": "中心对称是旋转180°的特殊情况",
+      "grade": "9-up"
+    },
+    {
+      "topicId": "mt_ch24_001",
+      "prerequisiteId": "mt_ch13_003",
+      "strength": "hard",
+      "reason": "圆的性质证明需三角形全等知识（垂径定理证明）",
+      "grade": "9-up"
+    },
+    {
+      "topicId": "mt_ch24_002",
+      "prerequisiteId": "mt_ch24_001",
+      "strength": "hard",
+      "reason": "弧弦圆心角关系在垂径定理基础上深化",
+      "grade": "9-up"
+    },
+    {
+      "topicId": "mt_ch24_003",
+      "prerequisiteId": "mt_ch24_002",
+      "strength": "hard",
+      "reason": "切线性质证明用到圆周角定理和直径性质",
+      "grade": "9-up"
+    },
+    {
+      "topicId": "mt_ch24_004",
+      "prerequisiteId": "mt_ch24_001",
+      "strength": "hard",
+      "reason": "弧长公式依赖圆心角和半径的概念",
+      "grade": "9-up"
+    },
+    {
+      "topicId": "mt_ch24_004",
+      "prerequisiteId": "mt_ch24_003",
+      "strength": "soft",
+      "reason": "圆锥侧面展开得扇形，联系点线圆位置关系",
+      "grade": "9-up"
+    },
+    {
+      "topicId": "mt_ch26_001",
+      "prerequisiteId": "mt_ch22_001",
+      "strength": "hard",
+      "reason": "反比例函数是函数的一种类型，需建立在函数概念之上",
+      "grade": "9-down"
+    },
+    {
+      "topicId": "mt_ch26_002",
+      "prerequisiteId": "mt_ch23_002",
+      "strength": "soft",
+      "reason": "反比例函数图象分析参照一次函数图象的分析框架",
+      "grade": "9-down"
+    }
+  ],
+  "crossGrade": [
+    {
+      "topicId": "mt_ch8_001",
+      "prerequisiteId": "mt_ch1_016",
+      "strength": "hard",
+      "reason": "平方根是乘方的逆运算，需先掌握有理数乘方",
+      "grade": "7-down"
+    },
+    {
+      "topicId": "mt_ch8_003",
+      "prerequisiteId": "mt_ch1_003",
+      "strength": "hard",
+      "reason": "实数是有理数的扩展，需先掌握有理数分类",
+      "grade": "7-down"
+    },
+    {
+      "topicId": "mt_ch9_001",
+      "prerequisiteId": "mt_ch1_004",
+      "strength": "hard",
+      "reason": "坐标系建立在数轴基础上，x轴y轴都是数轴",
+      "grade": "7-down"
+    },
+    {
+      "topicId": "mt_ch10_001",
+      "prerequisiteId": "mt_ch3_001",
+      "strength": "hard",
+      "reason": "二元一次方程组是一元一次方程概念的推广，需先掌握方程基本概念",
+      "grade": "7-down"
+    },
+    {
+      "topicId": "mt_ch10_002",
+      "prerequisiteId": "mt_ch3_003",
+      "strength": "hard",
+      "reason": "代入消元最终转化为解一元一次方程",
+      "grade": "7-down"
+    },
+    {
+      "topicId": "mt_ch11_001",
+      "prerequisiteId": "mt_ch3_001",
+      "strength": "soft",
+      "reason": "不等式概念类比方程概念引入",
+      "grade": "7-down"
+    },
+    {
+      "topicId": "mt_ch11_002",
+      "prerequisiteId": "mt_ch3_002",
+      "strength": "soft",
+      "reason": "不等式性质类比等式性质，需先理解等式性质",
+      "grade": "7-down"
+    },
+    {
+      "topicId": "mt_ch11_003",
+      "prerequisiteId": "mt_ch3_003",
+      "strength": "hard",
+      "reason": "解不等式的步骤仿照解一元一次方程",
+      "grade": "7-down"
+    },
+    {
+      "topicId": "mt_ch13_003",
+      "prerequisiteId": "mt_ch7_002",
+      "strength": "hard",
+      "reason": "高线的定义涉及垂线概念",
+      "grade": "8-up"
+    },
+    {
+      "topicId": "mt_ch13_004",
+      "prerequisiteId": "mt_ch7_006",
+      "strength": "hard",
+      "reason": "证明内角和需要作平行线并利用平行线性质",
+      "grade": "8-up"
+    },
+    {
+      "topicId": "mt_ch14_001",
+      "prerequisiteId": "mt_ch7_008",
+      "strength": "soft",
+      "reason": "全等的引入通过平移、翻折、旋转，与平移变换有关联",
+      "grade": "8-up"
+    },
+    {
+      "topicId": "mt_ch15_001",
+      "prerequisiteId": "mt_ch7_008",
+      "strength": "soft",
+      "reason": "轴对称与平移都是图形变换，有概念类比",
+      "grade": "8-up"
+    },
+    {
+      "topicId": "mt_ch15_002",
+      "prerequisiteId": "mt_ch7_002",
+      "strength": "hard",
+      "reason": "轴对称性质涉及垂直平分的概念",
+      "grade": "8-up"
+    },
+    {
+      "topicId": "mt_ch16_001",
+      "prerequisiteId": "mt_ch1_016",
+      "strength": "hard",
+      "reason": "幂运算法则是有理数乘方运算的推广",
+      "grade": "8-up"
+    },
+    {
+      "topicId": "mt_ch16_002",
+      "prerequisiteId": "mt_ch2_005",
+      "strength": "hard",
+      "reason": "多项式乘法需要合并同类项",
+      "grade": "8-up"
+    },
+    {
+      "topicId": "mt_ch18_005",
+      "prerequisiteId": "mt_ch3_003",
+      "strength": "hard",
+      "reason": "分式方程去分母后转化为一元一次方程（或整式方程）求解",
+      "grade": "8-up"
+    },
+    {
+      "topicId": "mt_ch19_001",
+      "prerequisiteId": "mt_ch8_001",
+      "strength": "hard",
+      "reason": "二次根式是平方根概念的代数化延伸",
+      "grade": "8-down"
+    },
+    {
+      "topicId": "mt_ch20_001",
+      "prerequisiteId": "mt_ch13_004",
+      "strength": "soft",
+      "reason": "勾股定理是关于直角三角形的定理，需三角形基础",
+      "grade": "8-down"
+    },
+    {
+      "topicId": "mt_ch21_001",
+      "prerequisiteId": "mt_ch13_004",
+      "strength": "hard",
+      "reason": "多边形内角和公式从三角形内角和推导（分割为三角形）",
+      "grade": "8-down"
+    },
+    {
+      "topicId": "mt_ch21_002",
+      "prerequisiteId": "mt_ch7_005",
+      "strength": "hard",
+      "reason": "平行四边形定义和性质涉及平行线判定和性质",
+      "grade": "8-down"
+    },
+    {
+      "topicId": "mt_ch22_001",
+      "prerequisiteId": "mt_ch9_001",
+      "strength": "soft",
+      "reason": "函数图象需要坐标系基础",
+      "grade": "8-down"
+    },
+    {
+      "topicId": "mt_ch22_002",
+      "prerequisiteId": "mt_ch9_001",
+      "strength": "hard",
+      "reason": "图象法需要平面直角坐标系",
+      "grade": "8-down"
+    },
+    {
+      "topicId": "mt_ch23_003",
+      "prerequisiteId": "mt_ch11_003",
+      "strength": "soft",
+      "reason": "从图象读不等式解集需一元一次不等式基础",
+      "grade": "8-down"
+    },
+    {
+      "topicId": "mt_ch23_003",
+      "prerequisiteId": "mt_ch10_001",
+      "strength": "soft",
+      "reason": "两函数交点即方程组的解",
+      "grade": "8-down"
+    },
+    {
+      "topicId": "mt_ch24_001",
+      "prerequisiteId": "mt_ch12_001",
+      "strength": "soft",
+      "reason": "数据分析建立在统计调查数据收集基础上",
+      "grade": "8-down"
+    },
+    {
+      "topicId": "mt_ch24_002",
+      "prerequisiteId": "mt_ch8_001",
+      "strength": "soft",
+      "reason": "标准差涉及开平方运算",
+      "grade": "8-down"
+    },
+    {
+      "topicId": "mt_ch21_001",
+      "prerequisiteId": "mt_ch15_001",
+      "strength": "hard",
+      "reason": "一元二次方程是整式方程，需整式运算基础（整式乘法、因式分解）",
+      "grade": "9-up"
+    },
+    {
+      "topicId": "mt_ch21_002",
+      "prerequisiteId": "mt_ch16_001",
+      "strength": "hard",
+      "reason": "配方法用到完全平方公式 (a+b)²",
+      "grade": "9-up"
+    },
+    {
+      "topicId": "mt_ch21_004",
+      "prerequisiteId": "mt_ch16_001",
+      "strength": "hard",
+      "reason": "因式分解法直接用到八上因式分解技能",
+      "grade": "9-up"
+    },
+    {
+      "topicId": "mt_ch23_001",
+      "prerequisiteId": "mt_ch14_001",
+      "strength": "soft",
+      "reason": "旋转对称性与轴对称（八上）是平行的图形变换",
+      "grade": "9-up"
+    },
+    {
+      "topicId": "mt_ch24_001",
+      "prerequisiteId": "mt_ch13_003",
+      "strength": "hard",
+      "reason": "圆的性质证明需三角形全等知识（垂径定理证明）",
+      "grade": "9-up"
+    },
+    {
+      "topicId": "mt_ch25_001",
+      "prerequisiteId": "mt_ch12_001",
+      "strength": "soft",
+      "reason": "概率建立在已有的数据统计基础上（七上统计调查）",
+      "grade": "9-up"
+    },
+    {
+      "topicId": "mt_ch26_001",
+      "prerequisiteId": "mt_ch22_001",
+      "strength": "hard",
+      "reason": "反比例函数是函数的一种类型，需建立在函数概念之上",
+      "grade": "9-down"
+    },
+    {
+      "topicId": "mt_ch26_002",
+      "prerequisiteId": "mt_ch23_002",
+      "strength": "soft",
+      "reason": "反比例函数图象分析参照一次函数图象的分析框架",
+      "grade": "9-down"
+    },
+    {
+      "topicId": "mt_ch27_001",
+      "prerequisiteId": "mt_ch13_001",
+      "strength": "hard",
+      "reason": "相似图形概念是全等三角形的推广（全等=相似比为1）",
+      "grade": "9-down"
+    },
+    {
+      "topicId": "mt_ch27_002",
+      "prerequisiteId": "mt_ch13_003",
+      "strength": "hard",
+      "reason": "AA/SAS/SSS判定与全等判定方法并行，需对比理解",
+      "grade": "9-down"
+    },
+    {
+      "topicId": "mt_ch27_004",
+      "prerequisiteId": "mt_ch9_001",
+      "strength": "hard",
+      "reason": "坐标系中的位似变换需要平面直角坐标系基础",
+      "grade": "9-down"
+    },
+    {
+      "topicId": "mt_ch28_001",
+      "prerequisiteId": "mt_ch20_001",
+      "strength": "hard",
+      "reason": "锐角三角函数定义在直角三角形中，需勾股定理求斜边",
+      "grade": "9-down"
+    },
+    {
+      "topicId": "mt_ch29_001",
+      "prerequisiteId": "mt_ch13_001",
+      "strength": "soft",
+      "reason": "投影概念涉及几何图形在平面上的映射",
+      "grade": "9-down"
+    }
+  ],
+  "cyclesOnUniqueNodes": [],
+  "schemaErrors": [
+    {
+      "file": "data/dependencies.json",
+      "errors": [
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "edgeCount"
+          },
+          "message": "must have required property 'edgeCount'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/additionalProperties",
+          "keyword": "additionalProperties",
+          "params": {
+            "additionalProperty": "dependencyCount"
+          },
+          "message": "must NOT have additional properties"
+        }
+      ]
+    },
+    {
+      "file": "data/7-down/topics.json",
+      "errors": [
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "topicCount"
+          },
+          "message": "must have required property 'topicCount'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/additionalProperties",
+          "keyword": "additionalProperties",
+          "params": {
+            "additionalProperty": "subject"
+          },
+          "message": "must NOT have additional properties"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/additionalProperties",
+          "keyword": "additionalProperties",
+          "params": {
+            "additionalProperty": "grade"
+          },
+          "message": "must NOT have additional properties"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/additionalProperties",
+          "keyword": "additionalProperties",
+          "params": {
+            "additionalProperty": "textbook"
+          },
+          "message": "must NOT have additional properties"
+        }
+      ]
+    },
+    {
+      "file": "data/7-down/dependencies.json",
+      "errors": [
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "edgeCount"
+          },
+          "message": "must have required property 'edgeCount'"
+        }
+      ]
+    },
+    {
+      "file": "data/7-down/clusters.json",
+      "errors": [
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "clusterCount"
+          },
+          "message": "must have required property 'clusterCount'"
+        }
+      ]
+    },
+    {
+      "file": "data/7-down/curriculum-standards.json",
+      "errors": [
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "curriculumCount"
+          },
+          "message": "must have required property 'curriculumCount'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "curricula"
+          },
+          "message": "must have required property 'curricula'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/additionalProperties",
+          "keyword": "additionalProperties",
+          "params": {
+            "additionalProperty": "version"
+          },
+          "message": "must NOT have additional properties"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/additionalProperties",
+          "keyword": "additionalProperties",
+          "params": {
+            "additionalProperty": "standards"
+          },
+          "message": "must NOT have additional properties"
+        }
+      ]
+    },
+    {
+      "file": "data/8-up/topics.json",
+      "errors": [
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "topicCount"
+          },
+          "message": "must have required property 'topicCount'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/additionalProperties",
+          "keyword": "additionalProperties",
+          "params": {
+            "additionalProperty": "subject"
+          },
+          "message": "must NOT have additional properties"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/additionalProperties",
+          "keyword": "additionalProperties",
+          "params": {
+            "additionalProperty": "grade"
+          },
+          "message": "must NOT have additional properties"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/additionalProperties",
+          "keyword": "additionalProperties",
+          "params": {
+            "additionalProperty": "textbook"
+          },
+          "message": "must NOT have additional properties"
+        }
+      ]
+    },
+    {
+      "file": "data/8-up/dependencies.json",
+      "errors": [
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "edgeCount"
+          },
+          "message": "must have required property 'edgeCount'"
+        }
+      ]
+    },
+    {
+      "file": "data/8-up/clusters.json",
+      "errors": [
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "clusterCount"
+          },
+          "message": "must have required property 'clusterCount'"
+        }
+      ]
+    },
+    {
+      "file": "data/8-up/curriculum-standards.json",
+      "errors": [
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "curriculumCount"
+          },
+          "message": "must have required property 'curriculumCount'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "curricula"
+          },
+          "message": "must have required property 'curricula'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/additionalProperties",
+          "keyword": "additionalProperties",
+          "params": {
+            "additionalProperty": "version"
+          },
+          "message": "must NOT have additional properties"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/additionalProperties",
+          "keyword": "additionalProperties",
+          "params": {
+            "additionalProperty": "standards"
+          },
+          "message": "must NOT have additional properties"
+        }
+      ]
+    },
+    {
+      "file": "data/8-down/topics.json",
+      "errors": [
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "topicCount"
+          },
+          "message": "must have required property 'topicCount'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/additionalProperties",
+          "keyword": "additionalProperties",
+          "params": {
+            "additionalProperty": "subject"
+          },
+          "message": "must NOT have additional properties"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/additionalProperties",
+          "keyword": "additionalProperties",
+          "params": {
+            "additionalProperty": "grade"
+          },
+          "message": "must NOT have additional properties"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/additionalProperties",
+          "keyword": "additionalProperties",
+          "params": {
+            "additionalProperty": "textbook"
+          },
+          "message": "must NOT have additional properties"
+        }
+      ]
+    },
+    {
+      "file": "data/8-down/dependencies.json",
+      "errors": [
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "edgeCount"
+          },
+          "message": "must have required property 'edgeCount'"
+        }
+      ]
+    },
+    {
+      "file": "data/8-down/clusters.json",
+      "errors": [
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "clusterCount"
+          },
+          "message": "must have required property 'clusterCount'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/additionalProperties",
+          "keyword": "additionalProperties",
+          "params": {
+            "additionalProperty": "standards"
+          },
+          "message": "must NOT have additional properties"
+        }
+      ]
+    },
+    {
+      "file": "data/9-up/topics.json",
+      "errors": [
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "topicCount"
+          },
+          "message": "must have required property 'topicCount'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/additionalProperties",
+          "keyword": "additionalProperties",
+          "params": {
+            "additionalProperty": "subject"
+          },
+          "message": "must NOT have additional properties"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/additionalProperties",
+          "keyword": "additionalProperties",
+          "params": {
+            "additionalProperty": "grade"
+          },
+          "message": "must NOT have additional properties"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/additionalProperties",
+          "keyword": "additionalProperties",
+          "params": {
+            "additionalProperty": "textbook"
+          },
+          "message": "must NOT have additional properties"
+        }
+      ]
+    },
+    {
+      "file": "data/9-up/dependencies.json",
+      "errors": [
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "edgeCount"
+          },
+          "message": "must have required property 'edgeCount'"
+        }
+      ]
+    },
+    {
+      "file": "data/9-up/clusters.json",
+      "errors": [
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "clusterCount"
+          },
+          "message": "must have required property 'clusterCount'"
+        }
+      ]
+    },
+    {
+      "file": "data/9-up/curriculum-standards.json",
+      "errors": [
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "curriculumCount"
+          },
+          "message": "must have required property 'curriculumCount'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "curricula"
+          },
+          "message": "must have required property 'curricula'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/additionalProperties",
+          "keyword": "additionalProperties",
+          "params": {
+            "additionalProperty": "version"
+          },
+          "message": "must NOT have additional properties"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/additionalProperties",
+          "keyword": "additionalProperties",
+          "params": {
+            "additionalProperty": "standards"
+          },
+          "message": "must NOT have additional properties"
+        }
+      ]
+    },
+    {
+      "file": "data/9-down/topics.json",
+      "errors": [
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "topicCount"
+          },
+          "message": "must have required property 'topicCount'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/additionalProperties",
+          "keyword": "additionalProperties",
+          "params": {
+            "additionalProperty": "subject"
+          },
+          "message": "must NOT have additional properties"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/additionalProperties",
+          "keyword": "additionalProperties",
+          "params": {
+            "additionalProperty": "grade"
+          },
+          "message": "must NOT have additional properties"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/additionalProperties",
+          "keyword": "additionalProperties",
+          "params": {
+            "additionalProperty": "textbook"
+          },
+          "message": "must NOT have additional properties"
+        }
+      ]
+    },
+    {
+      "file": "data/9-down/dependencies.json",
+      "errors": [
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "edgeCount"
+          },
+          "message": "must have required property 'edgeCount'"
+        }
+      ]
+    },
+    {
+      "file": "data/9-down/clusters.json",
+      "errors": [
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "clusterCount"
+          },
+          "message": "must have required property 'clusterCount'"
+        }
+      ]
+    },
+    {
+      "file": "data/9-down/curriculum-standards.json",
+      "errors": [
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "curriculumCount"
+          },
+          "message": "must have required property 'curriculumCount'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "curricula"
+          },
+          "message": "must have required property 'curricula'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/additionalProperties",
+          "keyword": "additionalProperties",
+          "params": {
+            "additionalProperty": "version"
+          },
+          "message": "must NOT have additional properties"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/additionalProperties",
+          "keyword": "additionalProperties",
+          "params": {
+            "additionalProperty": "standards"
+          },
+          "message": "must NOT have additional properties"
+        }
+      ]
+    }
+  ]
+}
