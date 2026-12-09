@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-10",
+  "executable": "ShuJing-Offline.exe",
+  "bytes": 99990856,
+  "dataDirectory": "isolated temporary directory",
+  "method": "Real SEA executable + browser automation; all non-loopback requests blocked",
+  "results": [
+    {
+      "name": "EXE-01 空平台与无效包",
+      "status": "passed",
+      "evidence": "真正的 EXE 无内置数学包；损坏 JSON 和非法答案被拒绝，平台可继续操作"
+    },
+    {
+      "name": "EXE-02 完全关闭并重启",
+      "status": "passed",
+      "evidence": "第二次启动使用全新浏览器 context 和随机端口，仍从电脑文件恢复计划、错题提示、断点及完成记录"
+    },
+    {
+      "name": "EXE-03 导入、重复包、冲突包与记录隔离",
+      "status": "passed",
+      "evidence": "同版本重复导入不重置；同 ID 版本内容冲突拒绝；一目标测试包与数学包进度隔离，文本不作为 HTML 执行"
+    },
+    {
+      "name": "EXE-04 新版本并存与本机访问边界",
+      "status": "passed",
+      "evidence": "不同版本独立保留记录，可切回旧版；没有本机令牌的写入被拒绝"
+    },
+    {
+      "name": "EXE-05 再次重启、导出和无外网依赖",
+      "status": "passed",
+      "evidence": "课题包目录、当前包、奖励和进度跨第二次重启恢复；导出标注包版本；0 个外部请求和页面异常"
+    }
+  ],
+  "pageErrors": [],
+  "externalRequests": []
+}
