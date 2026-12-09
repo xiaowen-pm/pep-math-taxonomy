@@ -24,7 +24,7 @@ try{
  await page.locator('[data-choice="1"]').click();await page.locator('#continue-question').click();await page.locator('[data-choice="2"]').click();await page.locator('#continue-question').click();assert.equal(await page.locator('#completed').innerText(),'1');
  pass('EXE-02 完全关闭并重启','第二次启动使用全新浏览器 context 和随机端口，仍从电脑文件恢复计划、错题提示、断点及完成记录');
  const alternate=structuredClone(pack);alternate.id='pack-switch-test';alternate.title='测试课题包';alternate.curriculum={8:alternate.curriculum[8]};alternate.curriculum[8].tasks=alternate.curriculum[8].tasks.slice(0,1);alternate.curriculum[8].tasks[0].title='<img src=x onerror=alert(1)> 文字安全测试';
- await page.locator('#open-packs').click();await upload(page,pack);assert.match(await page.locator('#pack-message').innerText(),/已经导入/);
+ await page.locator('#open-packs').click();await page.screenshot({path:'docs/review-program/assets/07-pack-manager.png',fullPage:true});await upload(page,pack);assert.match(await page.locator('#pack-message').innerText(),/已经导入/);
  const conflict=structuredClone(pack);conflict.title='同版本不同内容';await upload(page,conflict);assert.match(await page.locator('#pack-message').innerText(),/不一致/);
  await upload(page,alternate);await use(page,alternate);await page.locator('#save-plan').click();assert.match(await page.locator('#goal-count').innerText(),/0 \/ 1/);assert.equal(await page.locator('#task-list img').count(),0);
  await page.locator('#quick-start').click();await page.locator('[data-choice="1"]').click();await page.locator('#continue-question').click();await page.locator('[data-choice="2"]').click();await page.locator('#continue-question').click();assert.equal(await page.locator('#completed').innerText(),'1');
@@ -33,7 +33,6 @@ try{
  const newer=structuredClone(pack);newer.version='1.0.1';await page.locator('#open-packs').click();await upload(page,newer);await use(page,newer);await page.locator('#save-plan').click();assert.match(await page.locator('#goal-count').innerText(),/0 \/ 3/);await page.locator('#open-packs').click();await use(page,pack);await page.locator('nav [data-page=report]').click();assert.equal(await page.locator('#completed').innerText(),'1');
  const unauthorized=await fetch(origin+'/api/state',{method:'POST',headers:{'Content-Type':'application/json'},body:'{}'});assert.equal(unauthorized.status,403);
  pass('EXE-04 新版本并存与本机访问边界','不同版本独立保留记录，可切回旧版；没有本机令牌的写入被拒绝');
- await page.locator('#open-packs').click();await page.screenshot({path:'docs/review-program/assets/07-pack-manager.png',fullPage:true});await page.locator('#close-packs').click();
  const downloadPromise=page.waitForEvent('download');await page.locator('#export').click();const download=await downloadPromise;const exported=JSON.parse(fs.readFileSync(await download.path(),'utf8'));assert.equal(exported.packKey,'junior-math-life@1.0.0');assert.equal(Object.keys(exported.state.records).length,1);
  await shutdown(page);await context.close();
  ({context,page}=await launch());await page.locator('#open-packs').waitFor();await page.locator('#open-packs').click();assert.equal(await page.locator('[data-pack-key]').count(),3);await page.locator('#close-packs').click();await page.locator('nav [data-page=report]').click();assert.equal(await page.locator('#reward-count').innerText(),'1');await shutdown(page);await context.close();

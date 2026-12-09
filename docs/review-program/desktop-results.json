@@ -2,6 +2,7 @@
   "date": "2026-12-10",
   "executable": "ShuJing-Offline.exe",
   "bytes": 99990856,
+  "dataDirectory": "isolated temporary directory",
   "method": "Real SEA executable + browser automation; all non-loopback requests blocked",
   "results": [
     {
@@ -31,6 +32,5 @@
     }
   ],
   "pageErrors": [],
-  "externalRequests": [],
-  "dataDirectory": "isolated temporary directory"
+  "externalRequests": []
 }
