@@ -1,0 +1,80 @@
+{
+  "runDate": "2026-12-10",
+  "simulatedStart": "2026-12-09T11:00:00Z",
+  "method": "Scripted browser journey simulation; not real student research",
+  "browser": "151.0.7922.138",
+  "scenarios": [
+    {
+      "name": "01 不愿开始：学校进度到三分钟入口",
+      "status": "passed",
+      "evidence": "两次操作进入第一个生活问题；无前置考试、计时器或排名"
+    },
+    {
+      "name": "02 连续猜错：示范、针对性补强、返回原题",
+      "status": "passed",
+      "evidence": "截距误解命中截距小例子；补强不增加周目标或扣奖励"
+    },
+    {
+      "name": "03 被打断：跨日返回、断点续做、保留信心",
+      "status": "passed",
+      "evidence": "三天后恢复同一道题及帮助历史；完成有奖励但不冒充独立掌握"
+    },
+    {
+      "name": "04 重复点击与重复练习",
+      "status": "passed",
+      "evidence": "同周同任务只发一枚印记；重复练习不覆盖第一次受助证据"
+    },
+    {
+      "name": "05 动手探索与奖励收藏",
+      "status": "passed",
+      "evidence": "参数实验回到独立生活变式；第二枚印记可选主题，刷新保留"
+    },
+    {
+      "name": "06 完成一周：明确结束点",
+      "status": "passed",
+      "evidence": "三个学校目标完成后建议休息，不自动追加刷题"
+    },
+    {
+      "name": "07 新一周与跨天复测",
+      "status": "passed",
+      "evidence": "周目标自然换周；旧卡和印记保留；旧周复测可访问，独立成功后撤下相应薄弱提示"
+    },
+    {
+      "name": "08 复测仍卡住：不会伪造掌握或永久卡死",
+      "status": "passed",
+      "evidence": "帮助后完成保持待独立检验；再过 48 小时可重试；不重复发同项复测奖励"
+    },
+    {
+      "name": "09 切换学校进度与三年级完整样板",
+      "status": "passed",
+      "evidence": "七上方程、八下一次函数、九上二次函数共九任务可完成；切换后恢复各自中断题；历史不丢失"
+    },
+    {
+      "name": "10 备份导出",
+      "status": "passed",
+      "evidence": "UI 导出含九个任务、十一枚唯一印记、复测状态与学校计划"
+    },
+    {
+      "name": "11 平板触摸与窄屏",
+      "status": "passed",
+      "evidence": "820/390 宽度的四个主模块无横向溢出；触摸完成答题与下一步，键盘可聚焦按钮（非真机认证）"
+    },
+    {
+      "name": "12 损坏记录保护",
+      "status": "passed",
+      "evidence": "不静默覆盖损坏原文；可以导出原文，再主动另存新记录"
+    },
+    {
+      "name": "13 存储不可写",
+      "status": "passed",
+      "evidence": "持续提示本次仅内存保存；仍可完成任务并导出，避免误以为刷新后可恢复"
+    },
+    {
+      "name": "14 全程离线与运行错误",
+      "status": "passed",
+      "evidence": "所有浏览器上下文均 offline；0 个 HTTP/HTTPS 请求、0 个页面异常"
+    }
+  ],
+  "pageErrors": [],
+  "externalRequests": []
+}
